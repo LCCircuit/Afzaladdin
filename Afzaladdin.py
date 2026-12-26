@@ -2,7 +2,7 @@ import telebot
 from telebot import types
 import random
 
-bot = telebot.TeleBot("6333102054:AAFpgPb3JmaN54p_HbvC3nrOtOpJCbFC-Ts")
+bot = telebot.TeleBot("API_TOKEN")
 
 @bot.message_handler(commands=['start'])
 def start(message):
